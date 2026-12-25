@@ -36,17 +36,17 @@
         I'm an <strong>AIML student</strong> with strong foundations in <strong>AI</strong>, <strong>full-stack development</strong>, <strong>machine learning</strong>, <strong>statistical modeling</strong> and <strong>Data Science</strong>.
       </p>
       <p>
-        I enjoy building <strong>React / Node.js</strong> applications and data-driven systems across <em>finance</em>, <em>cybersecurity</em>, and <em>predictive analytics</em> — turning mathematical ideas and APIs into practical software.
+        I enjoy building <strong>Software Solutions</strong> and data-driven systems across <em>finance</em>, <em>cybersecurity</em>, and <em>predictive analytics</em> — turning mathematical into practical software.
       </p>
     </td>
     <td width="40%" valign="top">
-      <p><strong>Currently Focused On</strong></p>
+      <p><strong>Currently Exploring On</strong></p>
       <ul>
-        <li>Data Structures &amp; Algorithms</li>
-        <li>AI &amp; Machine Learning</li>
+        <li>Applied Machine Learning & Deep Learning</li>
+        <li>RAG Systems and Agentic AI</li>
         <li>Full-Stack Web Development</li>
-        <li>Linux &amp; Systems Programming</li>
-        <li>Open Source Contributions</li>
+        <li>Data Structures and Algorithms</li>
+        <li>Backend Engineering and Cloud Infrastructure</li>
       </ul>
     </td>
   </tr>
