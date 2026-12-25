@@ -58,12 +58,6 @@
 
 ## ☾ Tech Stack
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,python,js,react,nodejs,express,vite,postgres,mongodb,linux&theme=dark&perline=10" alt="Tech Stack Icons" />
-  </a>
-</p>
-
 <div align="center">
 
 | Category | Technologies |
@@ -71,7 +65,9 @@
 | **Languages** | ![C++](https://img.shields.io/badge/C++-18181b?style=flat-square&logo=cplusplus&logoColor=e4e4e7) ![Python](https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=d4af37) ![JavaScript](https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=d4af37) ![SQL](https://img.shields.io/badge/SQL-18181b?style=flat-square&logo=postgresql&logoColor=e4e4e7) |
 | **Web & Backend** | ![React](https://img.shields.io/badge/React-18181b?style=flat-square&logo=react&logoColor=e4e4e7) ![Node.js](https://img.shields.io/badge/Node.js-18181b?style=flat-square&logo=nodedotjs&logoColor=e4e4e7) ![Express](https://img.shields.io/badge/Express.js-18181b?style=flat-square&logo=express&logoColor=e4e4e7) ![Vite](https://img.shields.io/badge/Vite-18181b?style=flat-square&logo=vite&logoColor=d4af37) |
 | **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181b?style=flat-square&logo=postgresql&logoColor=e4e4e7) ![MongoDB](https://img.shields.io/badge/MongoDB-18181b?style=flat-square&logo=mongodb&logoColor=e4e4e7) |
-| **AI / ML & Data** | ![NumPy](https://img.shields.io/badge/NumPy-18181b?style=flat-square&logo=numpy&logoColor=e4e4e7) ![Pandas](https://img.shields.io/badge/Pandas-18181b?style=flat-square&logo=pandas&logoColor=e4e4e7) ![SciPy](https://img.shields.io/badge/SciPy-18181b?style=flat-square&logo=scipy&logoColor=e4e4e7) ![scikit-learn](https://img.shields.io/badge/scikit--learn-18181b?style=flat-square&logo=scikitlearn&logoColor=d4af37) ![XGBoost](https://img.shields.io/badge/XGBoost-18181b?style=flat-square&logo=python&logoColor=d4af37) ![Matplotlib](https://img.shields.io/badge/Matplotlib-18181b?style=flat-square&logo=python&logoColor=e4e4e7) |
+| **ML & Data** | ![NumPy](https://img.shields.io/badge/NumPy-18181b?style=flat-square&logo=numpy&logoColor=e4e4e7) ![Pandas](https://img.shields.io/badge/Pandas-18181b?style=flat-square&logo=pandas&logoColor=e4e4e7) ![SciPy](https://img.shields.io/badge/SciPy-18181b?style=flat-square&logo=scipy&logoColor=e4e4e7) ![scikit-learn](https://img.shields.io/badge/scikit--learn-18181b?style=flat-square&logo=scikitlearn&logoColor=d4af37) ![XGBoost](https://img.shields.io/badge/XGBoost-18181b?style=flat-square&logo=python&logoColor=d4af37) ![Matplotlib](https://img.shields.io/badge/Matplotlib-18181b?style=flat-square&logo=python&logoColor=e4e4e7) |
+| **Deep Learning** | ![PyTorch](https://img.shields.io/badge/PyTorch-18181b?style=flat-square&logo=pytorch&logoColor=d4af37) ![TensorFlow](https://img.shields.io/badge/TensorFlow-18181b?style=flat-square&logo=tensorflow&logoColor=e4e4e7) |
+| **GenAI & Agentic AI** | ![LangChain](https://img.shields.io/badge/LangChain-18181b?style=flat-square&logo=langchain&logoColor=e4e4e7) ![LangGraph](https://img.shields.io/badge/LangGraph-18181b?style=flat-square&logo=langgraph&logoColor=d4af37) ![RAG](https://img.shields.io/badge/Hybrid_RAG-18181b?style=flat-square) ![Embeddings](https://img.shields.io/badge/Embeddings-18181b?style=flat-square) |
 
 </div>
 
@@ -112,16 +108,19 @@
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3>Total Malware — Malware Detection System</h3>
+      <h3><a href="https://github.com/AdarshHegde001/TrueLine">TrueLine — AI Brand Governance Platform</a></h3>
       <p>
-        <img src="https://img.shields.io/badge/Cybersecurity-Threat_Intelligence-18181b?style=flat-square&labelColor=27272a" alt="Cybersecurity" />
-        <img src="https://img.shields.io/badge/Hackathon-Project-b4943e?style=flat-square&labelColor=18181b" alt="Hackathon Project" />
+        <img src="https://img.shields.io/badge/Agentic_AI-Multi--Agent-18181b?style=flat-square&labelColor=27272a" alt="Agentic AI" />
+        <img src="https://img.shields.io/badge/RAG-Hybrid_Search-b4943e?style=flat-square&labelColor=18181b" alt="Hybrid RAG" />
+        <a href="https://github.com/AdarshHegde001/TrueLine">
+          <img src="https://img.shields.io/badge/View_Repo-%E2%86%92-27272a?style=flat-square&labelColor=18181b" alt="View TrueLine Repo" />
+        </a>
       </p>
       <p>
-        API-integrated malware detection system that processes file inputs, communicates with a remote threat intelligence service, and surfaces clear, descriptive analytical reports for rapid inspection.
+        Open-source AI-powered brand governance platform that reviews content against organizational guidelines, style guides, and compliance rules. Combines <strong>hybrid RAG</strong>, <strong>multi-agent workflows</strong>, and <strong>evidence-based deterministic verification</strong> for accurate, context-aware feedback.
       </p>
       <p>
-        <code>Threat Intelligence API</code> · <code>File Analysis</code> · <code>Descriptive Reporting</code>
+        <code>LangGraph</code> · <code>Hybrid RAG</code> · <code>Embeddings</code> · <code>Multi-Agent Workflows</code>
       </p>
     </td>
   </tr>
@@ -133,15 +132,33 @@
 
 ## ☾ Let's Connect
 
-<p align="center">
-  <a href="https://github.com/AdarshHegde001">
-    <img src="https://img.shields.io/badge/GitHub-18181b?style=for-the-badge&logo=github&logoColor=f4f4f5" alt="GitHub" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/adarsh-hegde-1026533a4/">
-    <img src="https://img.shields.io/badge/LinkedIn-18181b?style=for-the-badge&logo=linkedin&logoColor=d4af37" alt="LinkedIn" />
-  </a>
-</p>
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="760">
+        <br>
+        <h3>Always Open to Collaborate &amp; Build Something Meaningful</h3>
+        <p>
+          Whether it's <strong>AI / ML</strong>, <strong>Agentic Workflows</strong>, <strong>full-stack products</strong>, <strong>hackathons</strong>, or <strong>open source</strong> — feel free to reach out, share an idea, or start a conversation.
+        </p>
+        <p>
+          <code>Open to Collaboration</code> &nbsp;·&nbsp; <code>Hackathons</code> &nbsp;·&nbsp; <code>Open Source</code> &nbsp;·&nbsp; <code>AI / ML Research</code>
+        </p>
+        <br>
+        <a href="https://github.com/AdarshHegde001">
+          <img src="https://img.shields.io/badge/GitHub-Explore_My_Work-18181b?style=for-the-badge&labelColor=27272a&logo=github&logoColor=f4f4f5" alt="GitHub" />
+        </a>
+        &nbsp;&nbsp;
+        <a href="https://www.linkedin.com/in/adarsh-hegde-1026533a4/">
+          <img src="https://img.shields.io/badge/LinkedIn-Say_Hello-18181b?style=for-the-badge&labelColor=b4943e&logo=linkedin&logoColor=09090b" alt="LinkedIn" />
+        </a>
+        <br><br>
+      </td>
+    </tr>
+  </table>
+</div>
+
+<br>
 
 <p align="center">
   <em>Learning &rarr; Building &rarr; Contributing &rarr; Improving</em> ☾
