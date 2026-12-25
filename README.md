@@ -33,7 +33,7 @@
   <tr>
     <td width="60%" valign="top">
       <p>
-        I'm an <strong>AIML undergraduate</strong> with strong foundations in <strong>Python</strong>, <strong>full-stack development</strong>, <strong>machine learning</strong>, and <strong>statistical modeling</strong>.
+        I'm an <strong>AIML student</strong> with strong foundations in <strong>AI</strong>, <strong>full-stack development</strong>, <strong>machine learning</strong>, <strong>statistical modeling</strong> and <strong>Data Science</strong>.
       </p>
       <p>
         I enjoy building <strong>React / Node.js</strong> applications and data-driven systems across <em>finance</em>, <em>cybersecurity</em>, and <em>predictive analytics</em> — turning mathematical ideas and APIs into practical software.
