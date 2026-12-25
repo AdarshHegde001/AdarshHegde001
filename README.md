@@ -108,7 +108,7 @@
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3><a href="https://github.com/AdarshHegde001/TrueLine">TrueLine — AI Brand Governance Platform</a></h3>
+      <h3>TrueLine — AI Brand Governance Platform</h3>
       <p>
         <img src="https://img.shields.io/badge/Agentic_AI-Multi--Agent-18181b?style=flat-square&labelColor=27272a" alt="Agentic AI" />
         <img src="https://img.shields.io/badge/RAG-Hybrid_Search-b4943e?style=flat-square&labelColor=18181b" alt="Hybrid RAG" />
