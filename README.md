@@ -1,6 +1,6 @@
 <!-- HERO BANNER -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:18181b,100:27272a&height=210&section=header&text=Adarsh%20Hegde&fontSize=56&fontColor=f4f4f5&fontAlignY=38&desc=%E2%98%BE%20AIML%20Undergraduate%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20Open%20Source&descSize=17&descColor=d4af37&descAlignY=62&animation=fadeIn" alt="Adarsh Hegde Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:18181b,100:27272a&height=210&section=header&text=Adarsh%20Hegde&fontSize=56&fontColor=f4f4f5&fontAlignY=38&desc=%E2%98%BE%20AIML%20Student%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20Open%20Source&descSize=17&descColor=d4af37&descAlignY=62&animation=fadeIn" alt="Adarsh Hegde Banner" />
 </p>
 
 <p align="center">
