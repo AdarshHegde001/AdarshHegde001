@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/AdarshHegde001">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=B4943E&center=true&vCenter=true&width=620&lines=Building+AI%2FML+%26+Full-Stack+Web+Projects;Learning+DSA+%26+Linux+Systems+Programming;Modeling+Data%2C+Finance+%26+Predictive+Systems;Exploring+Open+Source+Contributions" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=B4943E&center=true&vCenter=true&width=620&lines=Building+AI%2FML+%26+Full-Stack+Web+Projects;Learning+DSA+%26+System+Design;Modeling+Data%2C+Finance+%26+Predictive+Systems;Exploring+Open+Source+Contributions" alt="Typing SVG" />
   </a>
 </p>
 
